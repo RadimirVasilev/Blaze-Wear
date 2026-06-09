@@ -1,0 +1,299 @@
+/* Blaze Wear special products page */
+.nav-blaze{
+  color:#ffe45c !important;
+  font-weight:900 !important;
+  text-shadow:0 0 14px rgba(255,138,31,.55);
+}
+
+.blaze-page-main{
+  padding-top:calc(var(--header-height) + 34px);
+  padding-bottom:80px;
+}
+
+.blaze-hero.container,
+.blaze-toolbar.container,
+#blazeProducts.container{
+  width:96%;
+  max-width:1400px;
+}
+
+.blaze-hero{
+  min-height:330px;
+  display:grid;
+  grid-template-columns:minmax(0,1.3fr) minmax(280px,.7fr);
+  gap:28px;
+  align-items:stretch;
+  margin-bottom:34px;
+  padding:34px;
+  border-radius:26px;
+  border:1px solid rgba(255,255,255,.09);
+  background:
+    radial-gradient(circle at 0 0, rgba(255,138,31,.40), transparent 44%),
+    radial-gradient(circle at 100% 20%, rgba(255,228,92,.15), transparent 38%),
+    linear-gradient(135deg, rgba(24,4,0,.96), rgba(86,24,2,.88));
+  box-shadow:0 28px 70px rgba(0,0,0,.72);
+  overflow:hidden;
+  position:relative;
+}
+
+.blaze-hero::after{
+  content:"";
+  position:absolute;
+  inset:auto -60px -120px auto;
+  width:280px;
+  height:280px;
+  border-radius:50%;
+  background:rgba(255,80,10,.32);
+  filter:blur(36px);
+  pointer-events:none;
+}
+
+.blaze-hero-content{
+  position:relative;
+  z-index:1;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  max-width:760px;
+}
+
+.blaze-kicker{
+  margin:0 0 8px;
+  color:#ffe45c;
+  font-weight:900;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  font-size:12px;
+}
+
+.blaze-hero h1{
+  margin:0 0 14px;
+  font-size:clamp(34px, 5vw, 64px);
+  line-height:.98;
+  text-transform:uppercase;
+  letter-spacing:.04em;
+}
+
+.blaze-hero p{
+  margin:0;
+  max-width:620px;
+  color:#ffd6b4;
+  font-size:16px;
+  line-height:1.75;
+  font-weight:600;
+}
+
+.blaze-hero-actions{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:24px;
+}
+
+.blaze-btn-soft{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:12px 20px;
+  border-radius:999px;
+  border:1px solid rgba(255,255,255,.15);
+  color:#fff;
+  text-decoration:none;
+  font-weight:800;
+  background:rgba(255,255,255,.08);
+}
+
+.blaze-hero-card{
+  position:relative;
+  z-index:1;
+  border-radius:24px;
+  border:1px solid rgba(255,255,255,.12);
+  background:
+    radial-gradient(circle at 50% 0, rgba(255,228,92,.28), transparent 45%),
+    linear-gradient(180deg, rgba(255,255,255,.10), rgba(0,0,0,.18));
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  min-height:250px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.10), 0 20px 45px rgba(0,0,0,.35);
+}
+
+.blaze-flame{
+  font-size:74px;
+  filter:drop-shadow(0 14px 22px rgba(255,90,0,.5));
+  animation:blazeHeroFloat 2.2s ease-in-out infinite;
+}
+
+.blaze-hero-card strong{
+  margin-top:12px;
+  color:#ffe45c;
+  font-size:24px;
+  letter-spacing:.08em;
+}
+
+.blaze-hero-card span{
+  margin-top:5px;
+  color:#fff;
+  font-weight:800;
+}
+
+@keyframes blazeHeroFloat{
+  0%,100%{ transform:translateY(0) scale(1); }
+  50%{ transform:translateY(-8px) scale(1.04); }
+}
+
+.blaze-toolbar{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:20px;
+  margin-bottom:24px;
+}
+
+.blaze-toolbar h2{
+  margin:0 0 6px;
+  font-size:24px;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+
+.blaze-toolbar p{
+  margin:0;
+  color:#ffd6b4;
+  font-weight:700;
+}
+
+.blaze-controls{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  flex-wrap:wrap;
+  justify-content:flex-end;
+}
+
+.blaze-search-input{
+  width:min(320px, 100%);
+  padding:13px 15px;
+  border-radius:16px;
+  border:1px solid rgba(255,255,255,.14);
+  outline:none;
+  background:rgba(14,4,0,.75);
+  color:#fff;
+  font-weight:700;
+}
+
+.blaze-search-input::placeholder{ color:rgba(255,230,199,.65); }
+.blaze-search-input:focus{ border-color:rgba(255,138,31,.9); box-shadow:0 0 0 3px rgba(255,138,31,.16); }
+
+.blaze-filter-chips{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+}
+
+.blaze-filter-chips button{
+  border:1px solid rgba(255,255,255,.13);
+  border-radius:999px;
+  padding:10px 14px;
+  background:rgba(255,255,255,.07);
+  color:#fff;
+  cursor:pointer;
+  font-weight:800;
+}
+
+.blaze-filter-chips button.active,
+.blaze-filter-chips button:hover{
+  background:linear-gradient(90deg, #ff8a1f, #ff3c1f);
+  color:#1d0700;
+  border-color:transparent;
+}
+
+.blaze-products-grid{
+  display:grid;
+  grid-template-columns:repeat(4, minmax(0,1fr));
+  gap:24px;
+}
+
+.blaze-product-card{
+  position:relative;
+  overflow:hidden;
+  border-radius:20px;
+  background:linear-gradient(180deg, rgba(25,5,0,.92), rgba(15,4,0,.88));
+  border:1px solid rgba(255,255,255,.07);
+  box-shadow:0 18px 40px rgba(0,0,0,.62);
+  transition:transform .22s ease, border-color .22s ease, box-shadow .22s ease;
+}
+
+.blaze-product-card:hover{
+  transform:translateY(-6px);
+  border-color:rgba(255,180,90,.85);
+  box-shadow:0 26px 70px rgba(0,0,0,.86);
+}
+
+.blaze-product-thumb{
+  display:block;
+  width:100%;
+  aspect-ratio:3/4;
+  background:rgba(0,0,0,.25);
+  overflow:hidden;
+}
+
+.blaze-product-thumb img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+  transition:transform .35s ease;
+}
+
+.blaze-product-card:hover .blaze-product-thumb img{ transform:scale(1.05); }
+
+.blaze-product-meta{ padding:13px 15px 17px; }
+.blaze-product-name{ margin:0 0 7px; font-size:15px; line-height:1.35; }
+.blaze-product-price{ color:#ff8a1f; font-weight:900; }
+.blaze-product-tag{
+  position:absolute;
+  top:12px;
+  left:12px;
+  padding:6px 10px;
+  border-radius:999px;
+  background:rgba(0,0,0,.58);
+  color:#ffe45c;
+  font-size:11px;
+  font-weight:900;
+  letter-spacing:.06em;
+  backdrop-filter:blur(8px);
+}
+
+.blaze-empty{
+  grid-column:1/-1;
+  padding:22px;
+  border-radius:18px;
+  border:1px dashed rgba(255,255,255,.16);
+  background:rgba(0,0,0,.18);
+  color:#ffd6b4;
+  font-weight:800;
+}
+
+@media (max-width:1100px){
+  .blaze-products-grid{ grid-template-columns:repeat(3, minmax(0,1fr)); }
+}
+
+@media (max-width:900px){
+  .blaze-hero{ grid-template-columns:1fr; padding:26px; }
+  .blaze-toolbar{ align-items:flex-start; flex-direction:column; }
+  .blaze-controls{ justify-content:flex-start; width:100%; }
+  .blaze-search-input{ width:100%; }
+}
+
+@media (max-width:720px){
+  .blaze-products-grid{ grid-template-columns:repeat(2, minmax(0,1fr)); gap:16px; }
+}
+
+@media (max-width:520px){
+  .blaze-page-main{ padding-top:calc(var(--header-height) + 22px); }
+  .blaze-hero{ padding:22px 18px; border-radius:20px; }
+  .blaze-products-grid{ grid-template-columns:1fr; }
+}
